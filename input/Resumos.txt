@@ -1,0 +1,40 @@
+Com base nas fontes fornecidas e no *abstract* do artigo sobre o sistema SIMS (*Sustainable Identification & Modeling System*), que foca na substituição do DEHP pelo ATBC utilizando ferramentas digitais, as seguintes fontes são altamente recomendadas para compor a revisão bibliográfica. Elas cobrem os temas de toxicologia computacional (*in silico*), substituição de químicos perigosos, inteligência artificial (IA) aplicada à química e avaliação de sustentabilidade:
+
+### 1. Substituição Química e Toxicologia Computacional (*In Silico*)
+Para fundamentar a transição de químicos perigosos (como o DEHP) para alternativas mais seguras (como o ATBC) e o uso de modelos preditivos:
+
+Raies e Bajic (2016) detalha como métodos computacionais são usados para analisar, simular e prever a toxicidade de produtos químicos, complementando testes *in vitro* e *in vivo*. Ele explica especificamente os modelos QSAR (*Quantitative Structure-Activity Relationship*), que são essenciais para prever *endpoints* de toxicidade baseados em descritores moleculares.
+
+Zhang et al. (2025), embora focado em fármacos, revisa o uso de IA e *Deep Learning* para previsão de toxicidade, abordando descritores moleculares (como propriedades físico-químicas e LogP) que são centrais no estudo do ATBC vs. DEHP. Discute também bancos de dados como o PubChem, utilizado no fluxo deste trabalho.
+
+Wassenaar et al. (2024) discute a aceitação regulatória e a confiança em modelos de IA/ML para avaliação de risco químico. É relevante para justificar a validade de ferramentas digitais em processos de decisão regulatória, abordando o problema da "caixa preta" e a explicabilidade dos modelos.
+
+
+### 2. Inteligência Artificial e Engenharia Química
+Para embasar a arquitetura digital e o uso de microsserviços/IA na descoberta de materiais:
+
+Hassan et al. (2026) mostra uma visão sobre a colaboração humano-IA na engenharia química. Discute como a IA melhora a análise de informações e o design experimental, acelerando a identificação de novos materiais. Também aborda o uso de descritores moleculares e aprendizado de máquina para prever propriedades e otimizar processos químicos.
+
+### 3. Avaliação do Ciclo de Vida (LCA) e Impacto Ambiental
+Para a parte do abstract que menciona a "lacuna entre design molecular e impacto ambiental":
+
+Amadei et al. (2025) mostra a necessidade de ferramentas que olhem para o impacto ambiental além da toxicidade imediata. Este trabalho faz uma revisão sobre como a Avaliação do Ciclo de Vida (LCA) é combinada com a Análise de Fluxo de Materiais (MFA) para mapear impactos ambientais na cadeia de valor de plásticos.
+
+Moraes et al. (2025) demonstra o design de novos materiais químicos deve ser validado por indicadores duplos de desempenho técnico e ambiental, superando abordagens que olham apenas para a toxicidade isolada
+
+
+É relevante para discutir como o design de novos plastificantes deve considerar tanto a função (eficácia) quanto a sustentabilidade.
+
+**Sugestão de Estrutura para a Revisão Bibliográfica:**
+1.  **Desafios dos Plastificantes Atuais:** Utilize o *Draft Thesis* e *Amadei et al.* para discutir os problemas do DEHP e a necessidade de alternativas.
+2.  **Toxicologia Computacional (QSAR e IA):** Utilize *Raies & Bajic* e *Zhang et al.* para explicar como o LogP e a toxicidade podem ser previstos digitalmente.
+3.  **Confiança em Modelos Digitais:** Utilize *Wassenaar et al.* para discutir a validação dessas ferramentas digitais.
+4.  **Estudos de Caso em Design de Materiais:** Utilize *Hassan et al.* e o próprio *SIMS Project* para exemplificar a aplicação prática dessas tecnologias.
+
+
+
+### X. Contexto de Plastificantes e Substituições Lamentáveis
+Para contextualizar o estudo de caso específico (DEHP vs. ATBC) e o problema das substituições que falham em ser mais seguras:
+
+*   **Draft Thesis (Suellen dos Santos Frank, 2025):** Esta fonte é extremamente pertinente pois aborda diretamente a estrutura de descoberta digital para materiais verdes. Ela cita o problema das "substituições lamentáveis" (*regrettable substitutions*), mencionando explicitamente o histórico de substituição de ftalatos e os riscos de bioacumulação e persistência,. O documento também discute o uso de ferramentas de IA (como o IBM ChemChat) para extrair dados de perigo e sustentabilidade, alinhando-se à metodologia do SIMS.
+*   **SIMS Project (Suellen e Martinez):** O próprio documento do projeto fornece os dados comparativos diretos, indicando que o DEHP possui um LogP alto (~7.6, indicando alto risco de bioacumulação), enquanto o ATBC mantém um LogP moderado (~4.8), sendo uma alternativa de menor risco,.

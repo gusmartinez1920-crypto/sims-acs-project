@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.class
+.env
+.venv
+env/
+venv/
+output/screening_results.csv
+output/screening_report.tex
+research/data/screening_results.csv
+research/plots/*.png
+*.log
+.agent/

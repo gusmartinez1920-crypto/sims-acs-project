@@ -1,0 +1,74 @@
+# ============================================================
+# Journal Rules — ACS Sustainable Chemistry & Engineering
+# ============================================================
+# This file defines the formatting and structural rules for
+# the target journal. The pipeline reads these rules to
+# generate and validate the LaTeX output.
+#
+# To switch journals: replace this file with the rules
+# for the new target (e.g., Green Chemistry RSC).
+# ============================================================
+
+[journal]
+name: ACS Sustainable Chemistry & Engineering
+publisher: American Chemical Society
+latex_class: achemso
+latex_options: journal=ascecg,manuscript=article
+citation_style: achemso
+url: https://pubs.acs.org/journal/ascecg
+
+[structure]
+# Required sections in order. Use COMBINED to merge two sections.
+sections: Abstract, Introduction, Methods, Results+Discussion COMBINED, Conclusions, Associated Content
+
+[abstract]
+format: single_paragraph
+must_contain: context, methodology, quantitative_results, sustainability_impact
+note: Mention explicit metrics (RMSE, R2, ROC, LogP ranges, etc.)
+
+[introduction]
+format: funnel
+start_with: global_regulatory_problem (EPA, IPCC, REACH, Kigali Amendment)
+then: limitations_of_current_methods (cost, time, complexity)
+end_with: proposed_solution_and_objective
+
+[methods]
+must_include: data_curation, software_tools, validation_metrics
+reproducibility: required (mention code/data availability)
+software_citation: required (RDKit, PubChem, etc.)
+
+[results_discussion]
+combined: true
+note: Present data and interpret immediately. Never separate.
+comparisons: required (compare with state of the art using tables)
+mechanistic_interpretation: required (explain WHY the model works)
+descriptor_analysis: required (molecular descriptors, functional groups)
+
+[conclusions]
+must_include: main_findings, sustainability_connection, limitations, tool_availability
+sustainability_phrases: green chemistry, sustainable alternatives, reduced animal testing
+
+[figures]
+format: high_resolution_png_or_tiff
+min_dpi: 300
+caption_style: descriptive
+recommended: heatmap, scatter_plot, radar_chart, risk_distribution
+
+[tables]
+style: booktabs
+comparison_table: required (your model vs state of the art)
+
+[tone]
+style: direct, technical, application-focused
+avoid: verbosity, excessive jargon without explanation
+emphasize: practical_applicability, regulatory_relevance, environmental_impact
+
+[references]
+style: ACS (author-date numeric)
+min_count: 30
+must_cite: foundational_methods, recent_2_years, regulatory_frameworks
+
+[data_availability]
+required: true
+platforms: GitHub, Supporting Information
+mention_in: Conclusions, Associated Content

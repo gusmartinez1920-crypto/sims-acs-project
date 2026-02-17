@@ -1,0 +1,14 @@
+Title: Digital Discovery Framework for Green Materials: Integrating Predictive Toxicology and Surrogate LCA via Microservices.
+Case Study: Non-phthalate plasticizers (ATBC vs DEHP).
+Journal Target: ACS Sustainable Chemistry & Engineering.
+
+Scope: This framework is compound-agnostic. While the primary case study focuses on
+plasticizers (phthalates vs. bio-based alternatives), the SIMS pipeline can screen
+any chemical compound available in the PubChem database, including:
+- Surfactants
+- Solvents
+- Pharmaceutical intermediates
+- Dyes and pigments
+- Monomers and additives
+
+References: See input/references.bib (BibTeX) and input/references/ (PDFs).
